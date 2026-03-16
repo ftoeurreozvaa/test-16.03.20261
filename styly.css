@@ -1,0 +1,12 @@
+.formular{
+max-width:600px;
+background:#cfe8ff;
+padding:20px;
+border:2px solid black;
+margin:auto;
+}
+output{
+font-weight:bold;
+margin-left:10px;
+}
+

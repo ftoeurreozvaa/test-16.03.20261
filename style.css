@@ -1,0 +1,14 @@
+body{
+background:#f8f9fa;
+}
+
+iframe{
+width:100%;
+height:250px;
+border:0;
+}
+
+.citrus-card{
+background-color: #e7a457;
+box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
